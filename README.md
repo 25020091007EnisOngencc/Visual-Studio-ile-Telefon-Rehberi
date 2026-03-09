@@ -13,9 +13,6 @@ Modern UI/UX: Alışılmışın dışında, mobil uygulama görünümünde moder
 * Dil: C#
 * Framework: .NET / Windows Forms
 * IDE: Visual Studio 2022
-
-## Cihaz Özellikleri
-
 * Model: Game Garaj Slayer X7T-5060.
 * Ekran Kartı: NVIDIA RTX 5060.
 * Kullanım Amacı: Yüksek performanslı bu kurulumu yazılım geliştirme (C, C++, Java), UI/UX tasarımı ve siber güvenlik çalışmaları için kullanmaktasın.
