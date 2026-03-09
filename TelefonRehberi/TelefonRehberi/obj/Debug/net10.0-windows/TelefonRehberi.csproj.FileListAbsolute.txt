@@ -1,0 +1,17 @@
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\bin\Debug\net10.0-windows\TelefonRehberi.exe
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\bin\Debug\net10.0-windows\TelefonRehberi.deps.json
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\bin\Debug\net10.0-windows\TelefonRehberi.runtimeconfig.json
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\bin\Debug\net10.0-windows\TelefonRehberi.dll
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\bin\Debug\net10.0-windows\TelefonRehberi.pdb
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.Form1.resources
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.Properties.Resources.resources
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.csproj.GenerateResource.cache
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.AssemblyInfoInputs.cache
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.AssemblyInfo.cs
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.csproj.CoreCompileInputs.cache
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.dll
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\refint\TelefonRehberi.dll
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.pdb
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\TelefonRehberi.genruntimeconfig.cache
+C:\Users\Enis\source\repos\TelefonRehberi\TelefonRehberi\obj\Debug\net10.0-windows\ref\TelefonRehberi.dll
