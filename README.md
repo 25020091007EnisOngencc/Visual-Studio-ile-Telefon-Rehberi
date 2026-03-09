@@ -9,7 +9,7 @@ Modern UI/UX: Alışılmışın dışında, mobil uygulama görünümünde moder
 * Dinamik Sayaç: Rehberde kayıtlı toplam kişi sayısını anlık olarak görüntüleme.
 * Görsel Destek: Her kişi için profil ikonları ve hızlı arama butonları.
 ---
-## 🛠️ Kullanılan Teknolojiler
+## 🛠️ Kullanılan Teknolojiler ve Teknik Detaylar
 * Dil: C#
 * Framework: .NET / Windows Forms
 * IDE: Visual Studio 2022
