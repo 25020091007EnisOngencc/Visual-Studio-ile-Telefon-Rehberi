@@ -1,5 +1,6 @@
 # 📱 Visual Studio ile Modern Telefon Rehberi
 Bu proje, C# ve Windows Forms (WinForms) kullanılarak geliştirilmiş, modern bir kullanıcı arayüzüne (UI) sahip masaüstü telefon rehberi uygulamasıdır. Kullanıcıların kişilerini estetik bir liste düzeninde görüntülemesini sağlar.
+
 ---
 ## ✨ Özellikler
 Modern UI/UX: Alışılmışın dışında, mobil uygulama görünümünde modern ve şık arayüz tasarımı.
@@ -12,6 +13,13 @@ Modern UI/UX: Alışılmışın dışında, mobil uygulama görünümünde moder
 * Dil: C#
 * Framework: .NET / Windows Forms
 * IDE: Visual Studio 2022
+
+## Cihaz Özellikleri
+
+* Model: Game Garaj Slayer X7T-5060.
+* Ekran Kartı: NVIDIA RTX 5060.
+* Kullanım Amacı: Yüksek performanslı bu kurulumu yazılım geliştirme (C, C++, Java), UI/UX tasarımı ve siber güvenlik çalışmaları için kullanmaktasın.
+
 ---
 ## 🚀 Kurulum
 Projeyi yerel makinenizde çalıştırmak için şu adımları izleyin:
